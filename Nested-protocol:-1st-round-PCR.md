@@ -18,11 +18,11 @@ Any reagents added to the PCR tubes or the master mix, with the exception of the
 
 The PCR is ran using the ‘16s MiSeq’ template on our PCR machine. The settings for the template were as follows:
 
-    95˚ C for 3 minutes
-    98˚ C for 20 seconds
-    55˚ C for 15 seconds
-    72˚ C for 30 seconds
-    72˚ C for 1 minute
+    Step 1: 95˚ C for 3 minutes
+    Step 2: 98˚ C for 20 seconds
+    Step 3: 55˚ C for 15 seconds
+    Step 4: 72˚ C for 30 seconds
+    Step 5: 72˚ C for 1 minute
 
 Steps 2-4 are repeated for 25 cycles. The “cover temperature” should be kept at 105˚ C and the total volume was set at 13uL.
 
