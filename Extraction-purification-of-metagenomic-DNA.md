@@ -1,4 +1,4 @@
-n our lab, different DNA extractions might be used for different types of samples.
+In our lab, different DNA extractions might be used for different types of samples.
 
 Overall, there are 2 major DNA extractions kits used in our lab:
 
